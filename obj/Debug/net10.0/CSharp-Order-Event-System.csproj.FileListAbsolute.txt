@@ -1,0 +1,4 @@
+C:\Users\CHETAN KHAJURIA\Desktop\Assignment 6\CSharp-Order-Event-System\obj\Debug\net10.0\CSharp-Order-Event-System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CHETAN KHAJURIA\Desktop\Assignment 6\CSharp-Order-Event-System\obj\Debug\net10.0\CSharp-Order-Event-System.AssemblyInfoInputs.cache
+C:\Users\CHETAN KHAJURIA\Desktop\Assignment 6\CSharp-Order-Event-System\obj\Debug\net10.0\CSharp-Order-Event-System.AssemblyInfo.cs
+C:\Users\CHETAN KHAJURIA\Desktop\Assignment 6\CSharp-Order-Event-System\obj\Debug\net10.0\CSharp-Order-Event-System.csproj.CoreCompileInputs.cache
