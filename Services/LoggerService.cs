@@ -1,10 +1,10 @@
 namespace OrderApp.Services
 {
-    public class SMSService
+    public class LoggerService
     {
-        public void SendSMS(Order order)
+        public void LogOrder(Order order)
         {
-            Console.WriteLine("SMS sent to " + order.CustomerName + " for Order ID: " + order.OrderId);
+            Console.WriteLine("Order logged successfully. Order ID: " + order.OrderId + ", Amount: " + order.Amount);
         }
     }
 }

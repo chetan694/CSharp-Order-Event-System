@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CSharp-Order-Event-System")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1a5f855ce146c440a1b8fc2a6ebb551d544e741")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0011e701228cc896f710c82b744b36bab2ae608a")]
 [assembly: System.Reflection.AssemblyProductAttribute("CSharp-Order-Event-System")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CSharp-Order-Event-System")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
